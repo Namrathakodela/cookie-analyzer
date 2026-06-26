@@ -1,0 +1,31 @@
+{
+  "name": "cookie-analyzer-server",
+  "version": "1.0.0",
+  "description": "Backend API for Cookie Analyzer using Express, Puppeteer, MongoDB, and PDFKit",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "cookies",
+    "privacy",
+    "security",
+    "puppeteer",
+    "mongodb",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "pdfkit": "^0.16.0",
+    "puppeteer": "^24.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
